@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.env.*
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.zip
+datasets/
+data/
+weights/
+runs/
+_daily_report_stage/
